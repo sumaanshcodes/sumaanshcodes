@@ -116,25 +116,72 @@ I build backend applications, design REST APIs and explore technologies that sol
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 💊 MediStock
+### 🌐 Hack4Tech — Official Website
 
-**Medical Inventory System**
+**Official Website | Technical Team Lead**
 
-<img src="https://img.shields.io/badge/Java-Spring%20Boot-16A34A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Database-PostgreSQL-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-Vite-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Role-Technical%20Team%20Lead-7C3AED?style=flat-square"/>
 
-A smart pharmacy inventory management platform.
+Built the official website for Hack4Tech, the technical club of GLA University, working with the team to create its digital presence.
 
-- Medicine & expiry tracking
-- JWT authentication
-- Barcode management
-- Automated reorder
-- POS billing & OCR
-- Voice search
+- Official club website and community presence
+- Dedicated team and member showcase
+- Events and activity sections
+- Responsive user interface
+- Modern React-based frontend
+
+[↗ Visit Official Website](https://www.hack4tech.tech/) · [↗ Explore Repository](https://github.com/sumaanshcodes/hack4tech-website)
 
 </td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🦅 RavenX'26
+
+**Event Website | Web Development**
+
+<img src="https://img.shields.io/badge/React-Frontend-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Development-Team%20Project-7C3AED?style=flat-square"/>
+
+A dedicated event website developed for RavenX'26.
+
+- Event landing page
+- Event schedule and timeline
+- Responsive interface
+- Event information and updates
+
+[↗ Explore Repository](https://github.com/Akshit109/ravenX)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Ignix 2.0
+
+**Event Management Platform**
+
+<img src="https://img.shields.io/badge/React-Vite-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Backend-Supabase-16A34A?style=flat-square"/>
+
+A digital platform built to simplify event management and participation.
+
+- Student registration
+- Digital lanyards
+- QR-based attendance
+- Admin dashboard
+- CSV reports
+
+[↗ Visit Live Website](https://ignix-2-0.vercel.app/)
+
+</td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### 🚀 CoachCode.ai
@@ -156,32 +203,31 @@ A platform designed to improve placement preparation.
 [↗ Explore Repository](https://github.com/Sumaanshcodes/CoachCode.ai)
 
 </td>
+<td width="50%" valign="top">
+
+### 💊 MediStock
+
+**Medical Inventory System**
+
+<img src="https://img.shields.io/badge/Java-Spring%20Boot-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Database-PostgreSQL-2563EB?style=flat-square"/>
+
+A smart pharmacy inventory management platform.
+
+- Medicine and expiry tracking
+- JWT authentication
+- Barcode management
+- Automated reorder
+- POS billing and OCR
+- Voice search
+
+</td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### ⚡ Ignix 2.0
-
-**Event Management Platform**
-
-<img src="https://img.shields.io/badge/React-Vite-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Backend-Supabase-16A34A?style=flat-square"/>
-
-A digital platform for managing events.
-
-- Student registration
-- Digital lanyards
-- QR attendance
-- Admin dashboard
-- CSV reports
-
-[↗ Visit Live Website](https://ignix-2-0.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡 Incident Management
+### 🛡 Incident Management System
 
 **Incident Tracking System**
 
