@@ -1,63 +1,63 @@
 
-<!-- =============== FEATURED PROJECTS =============== -->
+<!-- =============== FEATURED CREATIONS =============== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:020617,50:0C2945,100:0891B2&text=PROJECTS%20%26%20CREATIONS&fontSize=30&fontColor=67E8F9&desc=IDEAS%20TURNED%20INTO%20REAL%20PRODUCTS&descSize=12&descColor=BAE6FD&descAlignY=75"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:030712,50:102A43,100:164E63&text=FEATURED%20CREATIONS&fontSize=30&fontColor=67E8F9&desc=DESIGNING%20%7C%20DEVELOPING%20%7C%20BUILDING&descSize=12&descColor=BAE6FD&descAlignY=75"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Building+Things+That+Actually+Matter;Design.+Develop.+Deploy."/>
+<sub>A collection of projects, experiments and digital experiences I've worked on.</sub>
 
 </div>
 
-<!-- =============== MAIN FEATURED PROJECT =============== -->
+<!-- =============== HACK4TECH FEATURED =============== -->
 
 <table>
 <tr>
-<td>
+<td width="100%">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FEATURED%20PROJECT-TEAM%20DEVELOPMENT-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-FEATURED%20PROJECT-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM%20PROJECT-164E63?style=for-the-badge"/>
 
-# ⚡ HACK4TECH
+# ⚡ Hack4Tech — Official Website
 
-### Official Website · Student-Led Tech Community
+### The Digital Home of Hack4Tech Club, GLA University
 
 <a href="https://www.hack4tech.tech/">
-<img width="100%" src="https://img.shields.io/badge/🌐_EXPLORE%20OFFICIAL%20WEBSITE-Visit%20Hack4Tech-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EXPLORE%20LIVE%20WEBSITE-Visit%20Hack4Tech-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
 
-**The official digital presence of Hack4Tech Club, GLA University**, developed collaboratively with my team.
+A collaborative project developed with my team to establish the official online presence of Hack4Tech, representing its community, team, events and technical activities.
 
-A platform representing our technical community, its vision, activities, events and people.
+**What's inside**
 
-**Highlights**
-
-- Official club website and digital identity.
+- Modern club landing page and brand identity.
 - Dedicated About and community sections.
-- Team showcase and member profiles.
-- Event discovery and event information.
-- Responsive user interface.
-- Collaborative development and Git workflows.
+- Interactive team showcase.
+- Events and activities presentation.
+- Responsive UI and component-based architecture.
+- Collaborative development using Git and GitHub.
 
-**Tech Stack**
+**Built With**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,git,github&theme=dark"/>
+<div align="center">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,js,tailwind,git,github&theme=dark"/>
+
+</div>
 
 <div align="center">
 
 <a href="https://www.hack4tech.tech/">
-<img src="https://img.shields.io/badge/LIVE%20WEBSITE-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🌐_LIVE%20WEBSITE-0891B2?style=for-the-badge"/>
 </a>
-
 <a href="https://github.com/Sumaanshcodes/hack4tech-website">
-<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/⌘_SOURCE%20CODE-1E293B?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
@@ -66,41 +66,44 @@ A platform representing our technical community, its vision, activities, events 
 </tr>
 </table>
 
----
+<br/>
 
 <!-- =============== OTHER PROJECTS =============== -->
 
 <div align="center">
 
-## MORE PROJECTS
-
-<sub>Different ideas. Different challenges. One passion — building.</sub>
+<img src="https://img.shields.io/badge/MORE%20PROJECTS-Explore%20My%20Work-164E63?style=for-the-badge"/>
 
 </div>
 
 <table>
 <tr>
+
+<!-- RAVENX -->
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-### 🐦‍⬛ RAVENX'26
+<img src="https://img.shields.io/badge/02-EVENT%20PLATFORM-7C3AED?style=flat-square"/>
+
+## 🐦‍⬛ RavenX'26
 
 **Event Website & Digital Experience**
 
-<img src="https://img.shields.io/badge/PROJECT-EVENT%20PLATFORM-7C3AED?style=flat-square"/>
-
 </div>
 
-A collaborative event website project focused on creating an engaging digital experience.
+A collaborative event website project focused on delivering an engaging digital experience.
 
-- Event information and presentation.
+- Event landing page and UI.
 - Interactive event timeline.
-- Responsive UI improvements.
-- Event schedule and user experience.
-- Collaborative GitHub workflow.
+- Responsive design improvements.
+- Event information and schedule.
+- Git/GitHub collaboration.
 
-**Development:** React-based frontend development.
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=react,vite,js,tailwind,git&theme=dark"/>
 
 <div align="center">
 
@@ -112,28 +115,32 @@ A collaborative event website project focused on creating an engaging digital ex
 
 </td>
 
+<!-- IGNIX -->
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-### 🎟️ IGNIX 2.0
+<img src="https://img.shields.io/badge/03-EVENT%20MANAGEMENT-0891B2?style=flat-square"/>
+
+## 🎟️ Ignix 2.0
 
 **Event Management Platform**
 
-<img src="https://img.shields.io/badge/PROJECT-EVENT%20MANAGEMENT-0891B2?style=flat-square"/>
-
 </div>
 
-A digital event management solution with registration and attendance management.
+A digital platform designed to simplify event registration and attendance management.
 
-- Student registration.
+- Student registration system.
 - Digital lanyard generation.
 - QR-based attendance tracking.
 - Admin verification portal.
 - Attendance management.
 - CSV report generation.
 
-**Tech Stack:** React · Vite · Supabase
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=react,vite,supabase&theme=dark"/>
 
 <div align="center">
 
@@ -147,74 +154,90 @@ A digital event management solution with registration and attendance management.
 </tr>
 
 <tr>
+
+<!-- COACHCODE -->
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-### 🚀 CoachCode.ai
+<img src="https://img.shields.io/badge/04-FULL%20STACK-16A34A?style=flat-square"/>
+
+## 🚀 CoachCode.ai
 
 **Placement Preparation Platform**
 
-<img src="https://img.shields.io/badge/PROJECT-FULL%20STACK-16A34A?style=flat-square"/>
-
 </div>
 
-A multi-role placement preparation platform for students and faculty.
+A multi-role platform built to help students prepare for placements.
 
-- Student, Faculty and Admin roles.
-- JWT authentication.
-- Coding practice and mock tests.
+- Student, Faculty and Admin portals.
+- JWT authentication and authorization.
+- Coding practice.
+- Mock tests and assessments.
 - Study materials and smart notes.
-- REST API development.
+- REST API integration.
 
-**Tech Stack:** React · Node.js · Express · MySQL
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql&theme=dark"/>
 
 <div align="center">
 
 <a href="https://github.com/Sumaanshcodes/CoachCode.ai">
-<img src="https://img.shields.io/badge/GITHUB%20REPOSITORY-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/SOURCE%20CODE-16A34A?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
 
 </td>
 
+<!-- MEDISTOCK -->
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-### 💊 MediStock
+<img src="https://img.shields.io/badge/05-BACKEND%20ENGINEERING-0E7490?style=flat-square"/>
 
-**Medical Inventory Management**
+## 💊 MediStock
 
-<img src="https://img.shields.io/badge/PROJECT-BACKEND%20ENGINEERING-16A34A?style=flat-square"/>
+**Medical Inventory Management System**
 
 </div>
 
-A full-stack medical inventory and pharmacy management application.
+A full-stack application designed for pharmacy inventory and operations.
 
 - Medicine and expiry tracking.
 - Secure JWT authentication.
 - Role-based access control.
-- Barcode management.
+- Barcode tracking.
 - Automated reorder system.
 - POS billing and OCR.
+- Medicine alternatives and voice search.
 
-**Tech Stack:** Java · Spring Boot · PostgreSQL · React
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,react&theme=dark"/>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
 <br/>
 
+<!-- =============== PROJECT FOOTER =============== -->
+
+<div align="center">
+
 <a href="https://github.com/Sumaanshcodes?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-View%20GitHub%20Repositories-0891B2?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-View%20More%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<sub>From an idea to a working product — every project is another step forward.</sub>
 
 </div>
 
----
-
+<!-- =============== END FEATURED CREATIONS =============== -->
