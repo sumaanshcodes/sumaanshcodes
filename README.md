@@ -333,7 +333,7 @@ A backend-focused incident management application.
 <a href="mailto:sumanshyadav.1807@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
-<a href="https://sumaanshcodes.vercel.app">
+<a href="https://sumaanshcodes.xyz">
 <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel"/>
 </a>
 <a href="https://github.com/Sumaanshcodes">
