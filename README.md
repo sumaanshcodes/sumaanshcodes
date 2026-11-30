@@ -28,7 +28,7 @@ I build backend applications, design REST APIs and explore technologies that sol
 
 <br/>
 
-<a href="https://sumaanshcodes.vercel.app">
+<a href="https://sumaanshcodes.xyz">
 <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-Visit-0891B2?style=for-the-badge"/>
 </a>
 
