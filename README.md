@@ -105,21 +105,6 @@ I design and build reliable **REST APIs**, structured **relational database sche
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumaanshcodes&bg_color=040807&color=86efac&line=00ff7f&point=a3e635&area=true&area_color=10b981&hide_border=true" width="100%" alt="Sumansh Yadav GitHub contribution activity graph" />
 
 <br />
-
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=sumaanshcodes&show_icons=true&hide_border=true&bg_color=040807&title_color=00ff7f&icon_color=a3e635&text_color=cbd5e1&border_color=00ff7f&rank_icon=github&cache_seconds=1800"
-    height="168"
-    alt="Sumansh Yadav GitHub Statistics"
-  />
-  &nbsp;
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaanshcodes&layout=compact&langs_count=6&hide_border=true&bg_color=040807&title_color=00ff7f&text_color=cbd5e1&cache_seconds=1800"
-    height="168"
-    alt="Sumansh Yadav Most Used Programming Languages"
-  />
-</div>
-
 <br /><br />
 
 <img src="https://streak-stats.demolab.com?user=sumaanshcodes&hide_border=true&background=040807&border=00FF7F&stroke=123025&ring=00FF7F&fire=A3E635&currStreakLabel=00FF7F&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" width="68%" alt="Sumansh Yadav GitHub contribution streak" />
