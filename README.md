@@ -3,8 +3,6 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=sumaanshcodes&label=PROFILE%20VIEWS&color=00b862&labelColor=06120e&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/sumaanshcodes?label=FOLLOWERS&style=flat-square&color=10b981&labelColor=06120e&logo=github&logoColor=00ff7f" alt="GitHub Followers" />
-  &nbsp;
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff7f?style=flat-square&labelColor=06120e" alt="Status: Online" />
   &nbsp;
   <img src="https://img.shields.io/badge/FOCUS-BACKEND%20SYSTEMS-a855f7?style=flat-square&labelColor=06120e" alt="Focus: Backend Systems" />
@@ -108,9 +106,19 @@ I design and build reliable **REST APIs**, structured **relational database sche
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=sumaanshcodes&show_icons=true&hide_border=true&bg_color=040807&title_color=00ff7f&icon_color=a3e635&text_color=cbd5e1&ring_color=00ff7f" height="168" alt="Sumansh Yadav GitHub statistics" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaanshcodes&layout=compact&hide_border=true&bg_color=040807&title_color=00ff7f&text_color=cbd5e1" height="168" alt="Sumansh Yadav most-used programming languages" />
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=sumaanshcodes&show_icons=true&hide_border=true&bg_color=040807&title_color=00ff7f&icon_color=a3e635&text_color=cbd5e1&border_color=00ff7f&rank_icon=github&cache_seconds=1800"
+    height="168"
+    alt="Sumansh Yadav GitHub Statistics"
+  />
+  &nbsp;
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaanshcodes&layout=compact&langs_count=6&hide_border=true&bg_color=040807&title_color=00ff7f&text_color=cbd5e1&cache_seconds=1800"
+    height="168"
+    alt="Sumansh Yadav Most Used Programming Languages"
+  />
+</div>
 
 <br /><br />
 
