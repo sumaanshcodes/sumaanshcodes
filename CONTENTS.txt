@@ -1,19 +1,19 @@
-SUMAANSHCODES GITHUB PROFILE PACKAGE — DOOMSDAY EDITION
+SUMAANSHCODES GITHUB PROFILE PACKAGE
 
-README.md                             GitHub profile README (complete Doomsday layout)
-SETUP.md                              Step-by-step deployment & troubleshooting guide
-assets/doomsday-hero.svg              Animated hero banner with embedded portrait & hex reticle (1200x320)
-assets/doomsday-architecture.svg      Animated backend systems matrix with live circuit traces (1200x560)
-assets/doomsday-profile-card.svg      Animated profile showcase card with orbital avatar & highlights (1200x320)
-assets/doomsday-projects.svg          3-column Doomsday mission dossier cards for featured projects (1200x330)
-assets/doomsday-section-about.svg     Beveled section header — ABOUT ME (1200x54)
-assets/doomsday-section-stack.svg     Beveled section header — TECH ARSENAL (1200x54)
-assets/doomsday-section-projects.svg  Beveled section header — FEATURED MISSIONS (1200x54)
-assets/doomsday-section-stats.svg     Beveled section header — TELEMETRY & STREAK (1200x54)
-assets/doomsday-section-connect.svg   Beveled section header — CONNECT & CHANNELS (1200x54)
-assets/doomsday-footer.svg            Animated plasma horizon closing footer (1200x106)
-assets/avatar.jpg                     Extracted portrait source embedded in the SVGs
-.github/workflows/snake.yml           Automated daily contribution snake GitHub Action
+README.md                         GitHub profile README (complete layout)
+SETUP.md                          Step-by-step deployment & troubleshooting guide
+assets/hero.svg                   Animated hero banner with embedded portrait & hex reticle (1200x320)
+assets/architecture.svg           Animated backend systems matrix with live circuit traces (1200x560)
+assets/showcase-card.svg          Animated profile showcase card with orbital avatar & highlights (1200x320)
+assets/projects.svg               3-column project dossier cards (1200x330)
+assets/section-about.svg          Section header — ABOUT ME (1200x54)
+assets/section-stack.svg          Section header — TECH ARSENAL (1200x54)
+assets/section-projects.svg       Section header — FEATURED MISSIONS (1200x54)
+assets/section-stats.svg          Section header — TELEMETRY & STREAK (1200x54)
+assets/section-connect.svg        Section header — CONNECT & CHANNELS (1200x54)
+assets/footer.svg                 Animated plasma horizon closing footer (1200x106)
+assets/avatar.jpg                 Extracted portrait source embedded in the SVGs
+.github/workflows/snake.yml       Automated daily contribution snake GitHub Action
 
 LEGACY ASSETS (kept as fallback, not referenced by README.md):
 assets/hero-banner.svg / .png

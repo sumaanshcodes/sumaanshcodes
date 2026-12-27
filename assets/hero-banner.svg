@@ -42,7 +42,6 @@
     </style>
   </defs>
 
-  <!-- Base surfaces -->
   <rect x="1.5" y="1.5" width="1197" height="317" rx="16" fill="url(#hb-bg)" />
   <rect x="1.5" y="1.5" width="1197" height="317" rx="16" fill="url(#hb-grid)" />
   <rect x="1.5" y="1.5" width="1197" height="317" rx="16" fill="url(#hb-dots)" />
@@ -50,16 +49,12 @@
   <rect x="1.5" y="1.5" width="1197" height="317" rx="16" fill="url(#hb-glow-right)" />
   <rect x="1.5" y="1.5" width="1197" height="317" rx="16" fill="none" stroke="url(#hb-border)" stroke-width="1.5" />
 
-  <!-- Subtle diagonal accents -->
   <line x1="760" y1="2" x2="620" y2="318" stroke="#10b981" stroke-opacity="0.06" stroke-width="1" />
   <line x1="795" y1="2" x2="655" y2="318" stroke="#22d3ee" stroke-opacity="0.05" stroke-width="1" />
 
-  <!-- Precision corner brackets -->
   <path d="M22 40 V22 H40 M1160 22 H1178 V40 M22 280 V298 H40 M1160 298 H1178 V280" fill="none" stroke="#34d399" stroke-width="1.6" opacity="0.7" />
 
-  <!-- RIGHT: Custom Backend / AI Circuit Core Illustration -->
   <g>
-    <!-- Circuit trace paths radiating from core (948, 160) -->
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path d="M948 160 L860 160 L832 132 L765 132" stroke="#10b981" stroke-width="1.4" opacity="0.55" />
       <path d="M948 160 L868 160 L828 200 L785 200" stroke="#22d3ee" stroke-width="1.2" opacity="0.45" />
@@ -72,90 +67,69 @@
       <path d="M948 160 L1002 214 L1038 250 L1085 250" stroke="#22d3ee" stroke-width="1.1" opacity="0.38" />
     </g>
 
-    <!-- Orbital technical rings -->
     <circle cx="948" cy="160" r="118" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6" />
     <circle cx="948" cy="160" r="98" fill="none" stroke="#10b981" stroke-width="1" stroke-opacity="0.32" stroke-dasharray="28 12 8 12" />
     <circle cx="948" cy="160" r="76" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.38" stroke-dasharray="44 16" />
 
-    <!-- Axis tick marks -->
     <path d="M948 34 V48 M948 272 V286 M822 160 H836 M1060 160 H1074" stroke="#34d399" stroke-width="1.5" opacity="0.6" />
 
-    <!-- Outer Hexagon -->
     <polygon points="948,100 1000,130 1000,190 948,220 896,190 896,130" fill="#081418" fill-opacity="0.9" stroke="url(#hb-border)" stroke-width="2" />
-    <!-- Inner Hexagon -->
     <polygon points="948,118 984,139 984,181 948,202 912,181 912,139" fill="#0d2326" fill-opacity="0.88" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.7" />
 
-    <!-- Center glyph (backend API brackets) -->
     <text x="948" y="167" fill="#ecfdf5" font-size="25" font-weight="700" text-anchor="middle" filter="url(#hb-soft-glow)" class="mono">&lt;/&gt;</text>
     <text x="948" y="185" fill="#34d399" font-size="8.5" font-weight="600" letter-spacing="1.6" text-anchor="middle" class="mono">API CORE</text>
 
-    <!-- Satellite circuit nodes with labels -->
     <g font-size="9.5" font-weight="600" class="mono">
-      <!-- REST -->
       <rect x="716" y="120" width="52" height="24" rx="5" fill="#0a161c" stroke="#10b981" stroke-opacity="0.58" />
       <text x="742" y="136" fill="#6ee7b7" text-anchor="middle">REST</text>
       <circle cx="768" cy="132" r="3" fill="#10b981" filter="url(#hb-soft-glow)" />
 
-      <!-- AUTH -->
       <rect x="736" y="188" width="52" height="24" rx="5" fill="#0a161c" stroke="#22d3ee" stroke-opacity="0.55" />
       <text x="762" y="204" fill="#a5f3fc" text-anchor="middle">AUTH</text>
       <circle cx="788" cy="200" r="3" fill="#22d3ee" />
 
-      <!-- JAVA -->
       <rect x="762" y="58" width="52" height="24" rx="5" fill="#0a161c" stroke="#10b981" stroke-opacity="0.5" />
       <text x="788" y="74" fill="#a7f3d0" text-anchor="middle">JAVA</text>
       <circle cx="814" cy="70" r="2.8" fill="#10b981" />
 
-      <!-- NODE -->
       <rect x="1096" y="52" width="54" height="24" rx="5" fill="#0a161c" stroke="#10b981" stroke-opacity="0.5" />
       <text x="1123" y="68" fill="#a7f3d0" text-anchor="middle">NODE</text>
       <circle cx="1096" cy="64" r="2.8" fill="#10b981" />
 
-      <!-- SQL -->
       <rect x="1116" y="118" width="46" height="24" rx="5" fill="#0a161c" stroke="#22d3ee" stroke-opacity="0.55" />
       <text x="1139" y="134" fill="#a5f3fc" text-anchor="middle">SQL</text>
       <circle cx="1116" cy="130" r="3" fill="#22d3ee" filter="url(#hb-soft-glow)" />
 
-      <!-- RBAC -->
       <rect x="1116" y="184" width="52" height="24" rx="5" fill="#0a161c" stroke="#10b981" stroke-opacity="0.55" />
       <text x="1142" y="200" fill="#6ee7b7" text-anchor="middle">RBAC</text>
       <circle cx="1116" cy="196" r="3" fill="#10b981" />
 
-      <!-- Mini terminal chip bottom right -->
       <rect x="1008" y="242" width="150" height="28" rx="6" fill="#071015" stroke="#10b981" stroke-opacity="0.45" />
       <circle cx="1021" cy="256" r="3" fill="#10b981" />
       <text x="1031" y="260" fill="#94a3b8" font-size="9.5">status:</text>
       <text x="1077" y="260" fill="#34d399" font-size="9.5">200 OK</text>
       <text x="1123" y="260" fill="#22d3ee" font-size="9.5">JSON</text>
 
-      <!-- Bottom-left node chip -->
       <rect x="752" y="241" width="56" height="24" rx="5" fill="#0a161c" stroke="#10b981" stroke-opacity="0.45" />
       <text x="780" y="257" fill="#6ee7b7" text-anchor="middle">JWT</text>
       <circle cx="808" cy="253" r="2.8" fill="#10b981" />
     </g>
   </g>
 
-  <!-- LEFT: Clean Developer Identity & Typography -->
   <g>
-    <!-- Status eyebrow pill -->
     <rect x="56" y="48" width="320" height="26" rx="13" fill="#06221c" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.48" />
     <circle cx="72" cy="61" r="4" fill="#10b981" filter="url(#hb-soft-glow)" />
     <text x="85" y="65" fill="#6ee7b7" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">BACKEND-FOCUSED FULL-STACK DEVELOPER</text>
 
-    <!-- Main Name -->
     <text x="54" y="136" fill="#f8fafc" font-size="56" font-weight="800" letter-spacing="1.6" class="sans">SUMANSH YADAV</text>
 
-    <!-- Accent underline bar -->
     <rect x="56" y="150" width="96" height="3.5" rx="1.75" fill="url(#hb-title-accent)" />
     <line x1="164" y1="151.75" x2="640" y2="151.75" stroke="#1e293b" stroke-width="1" />
 
-    <!-- Core tagline -->
     <text x="56" y="186" fill="#cbd5e1" font-size="15.5" font-weight="500" class="sans">Building secure APIs, relational databases &amp; practical full-stack systems.</text>
 
-    <!-- Substack mono line -->
     <text x="56" y="214" fill="#5eead4" font-size="12.5" font-weight="600" letter-spacing="0.4" class="mono">Java  ·  Spring Boot  ·  Node.js  ·  Express.js  ·  PostgreSQL  ·  React.js</text>
 
-    <!-- Restrained dark glass chips -->
     <g font-size="11" font-weight="600" class="mono">
       <rect x="56" y="236" width="112" height="30" rx="7" fill="#0c151a" stroke="#10b981" stroke-opacity="0.4" />
       <text x="112" y="255" fill="#d1fae5" text-anchor="middle">REST APIs</text>

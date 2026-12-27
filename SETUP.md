@@ -12,20 +12,20 @@ sumaanshcodes-profile/
 ├── SETUP.md
 ├── CONTENTS.txt
 ├── assets/
-│   ├── doomsday-hero.svg              # Animated hero banner with embedded portrait (1200×320)
-│   ├── doomsday-architecture.svg      # Animated backend systems matrix (1200×560)
-│   ├── doomsday-profile-card.svg      # Animated profile showcase card (1200×320)
-│   ├── doomsday-projects.svg          # 3-column featured project dossiers (1200×330)
-│   ├── doomsday-section-about.svg     # Section header bar — About Me
-│   ├── doomsday-section-stack.svg     # Section header bar — Tech Arsenal
-│   ├── doomsday-section-projects.svg  # Section header bar — Featured Missions
-│   ├── doomsday-section-stats.svg     # Section header bar — Telemetry & Streak
-│   ├── doomsday-section-connect.svg   # Section header bar — Connect & Channels
-│   ├── doomsday-footer.svg            # Animated plasma wave footer (1200×106)
-│   └── avatar.jpg                     # Extracted portrait source
+│   ├── hero.svg
+│   ├── architecture.svg
+│   ├── showcase-card.svg
+│   ├── projects.svg
+│   ├── section-about.svg
+│   ├── section-stack.svg
+│   ├── section-projects.svg
+│   ├── section-stats.svg
+│   ├── section-connect.svg
+│   ├── footer.svg
+│   └── avatar.jpg
 └── .github/
     └── workflows/
-        └── snake.yml                  # Automated daily contribution snake workflow
+        └── snake.yml
 ```
 
 ---

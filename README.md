@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- 1. Top Tactical Status Strip -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=sumaanshcodes&label=PROFILE%20VIEWS&color=00b862&labelColor=06120e&style=flat-square" alt="Profile Views" />
   &nbsp;
@@ -10,23 +9,20 @@
   &nbsp;
   <img src="https://img.shields.io/badge/FOCUS-BACKEND%20SYSTEMS-a855f7?style=flat-square&labelColor=06120e" alt="Focus: Backend Systems" />
   &nbsp;
-  <img src="https://img.shields.io/badge/PROTOCOL-DOOMSDAY-a3e635?style=flat-square&labelColor=06120e" alt="Protocol: Doomsday" />
+  <img src="https://img.shields.io/badge/STACK-JAVA%20%7C%20NODE-a3e635?style=flat-square&labelColor=06120e" alt="Stack: Java and Node.js" />
 </p>
 
-<!-- 2. Doomsday Hero Banner (Animated SVG with Embedded Portrait) -->
-<img src="assets/doomsday-hero.svg" width="100%" alt="Sumansh Yadav — Doomsday Edition Hero Banner" />
+<img src="assets/hero.svg" width="100%" alt="Sumansh Yadav — Backend-Focused Full-Stack Developer Hero Banner" />
 
 <br />
 
-<!-- 3. Doomsday Centerpiece Systems Matrix (Animated SVG) -->
-<img src="assets/doomsday-architecture.svg" width="100%" alt="Backend Architecture — Doomsday Systems Matrix covering Java, Spring Boot, Node.js, Express.js, REST APIs, PostgreSQL, MySQL, MongoDB, JWT, and RBAC" />
+<img src="assets/architecture.svg" width="100%" alt="Backend Architecture — Systems Matrix covering Java, Spring Boot, Node.js, Express.js, REST APIs, PostgreSQL, MySQL, MongoDB, JWT, and RBAC" />
 
 </div>
 
 <br />
 
-<!-- 4. About Me -->
-<img src="assets/doomsday-section-about.svg" width="100%" alt="About Me" />
+<img src="assets/section-about.svg" width="100%" alt="About Me" />
 
 ### Sumansh Yadav
 
@@ -43,13 +39,12 @@ I design and build reliable **REST APIs**, structured **relational database sche
 <br />
 
 <div align="center">
-  <img src="assets/doomsday-profile-card.svg" width="100%" alt="Sumansh Yadav — Doomsday Profile Showcase Card" />
+  <img src="assets/showcase-card.svg" width="100%" alt="Sumansh Yadav — Profile Showcase Card" />
 </div>
 
 <br />
 
-<!-- 5. Tech Arsenal -->
-<img src="assets/doomsday-section-stack.svg" width="100%" alt="Tech Arsenal" />
+<img src="assets/section-stack.svg" width="100%" alt="Tech Arsenal" />
 
 <br />
 
@@ -68,13 +63,12 @@ I design and build reliable **REST APIs**, structured **relational database sche
 
 <br />
 
-<!-- 6. Featured Missions (Projects + Leadership) -->
-<img src="assets/doomsday-section-projects.svg" width="100%" alt="Featured Missions" />
+<img src="assets/section-projects.svg" width="100%" alt="Featured Missions" />
 
 <br />
 
 <div align="center">
-  <img src="assets/doomsday-projects.svg" width="100%" alt="Featured Projects — Doomsday Mission Dossiers: SRPS School ERP, CoachCode.ai, and MediStock" />
+  <img src="assets/projects.svg" width="100%" alt="Featured Projects: SRPS School ERP, CoachCode.ai, and MediStock" />
 </div>
 
 <br />
@@ -104,8 +98,7 @@ I design and build reliable **REST APIs**, structured **relational database sche
 
 <br />
 
-<!-- 7. Telemetry & Streak (GitHub Activity Dashboard) -->
-<img src="assets/doomsday-section-stats.svg" width="100%" alt="Telemetry and Streak" />
+<img src="assets/section-stats.svg" width="100%" alt="Telemetry and Streak" />
 
 <br />
 
@@ -139,8 +132,7 @@ I design and build reliable **REST APIs**, structured **relational database sche
 
 <br />
 
-<!-- 8. Connect & Channels -->
-<img src="assets/doomsday-section-connect.svg" width="100%" alt="Connect and Channels" />
+<img src="assets/section-connect.svg" width="100%" alt="Connect and Channels" />
 
 <br />
 
@@ -175,7 +167,6 @@ I design and build reliable **REST APIs**, structured **relational database sche
 
 <br />
 
-<!-- 9. Doomsday Closing Footer (Animated Wave SVG) -->
 <div align="center">
-  <img src="assets/doomsday-footer.svg" width="100%" alt="Doomsday Edition Closing Footer" />
+  <img src="assets/footer.svg" width="100%" alt="Closing Footer" />
 </div>
