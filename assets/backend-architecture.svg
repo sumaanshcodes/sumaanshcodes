@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Backend and System Architecture Diagram">
+  <defs>
+    <linearGradient id="ar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080b" />
+      <stop offset="50%" stop-color="#081014" />
+      <stop offset="100%" stop-color="#050a0d" />
+    </linearGradient>
+    <linearGradient id="ar-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c171c" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#081014" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="ar-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.82" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.82" />
+    </linearGradient>
+    <radialGradient id="ar-center-glow" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#05080b" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="ar-grid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.35" />
+    </pattern>
+    <marker id="ar-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 z" fill="#34d399" />
+    </marker>
+    <marker id="ar-arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 z" fill="#22d3ee" />
+    </marker>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, system-ui, -apple-system, Roboto, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="16" fill="url(#ar-bg)" />
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="16" fill="url(#ar-grid)" />
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="16" fill="url(#ar-center-glow)" />
+  <rect x="1.5" y="1.5" width="1197" height="557" rx="16" fill="none" stroke="url(#ar-border)" stroke-width="1.5" />
+
+  <!-- Corner Brackets -->
+  <path d="M22 40 V22 H40 M1160 22 H1178 V40 M22 520 V538 H40 M1160 538 H1178 V520" fill="none" stroke="#34d399" stroke-width="1.6" opacity="0.72" />
+
+  <!-- Header -->
+  <text x="600" y="54" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="3.2" text-anchor="middle" class="sans">BACKEND &amp; SYSTEM ARCHITECTURE</text>
+  <text x="600" y="80" fill="#34d399" font-size="11.5" font-weight="600" letter-spacing="1.6" text-anchor="middle" class="mono">JAVA  /  SPRING BOOT  /  NODE.JS  /  EXPRESS.JS  /  REST APIs  /  DATABASES  /  SECURITY</text>
+  <line x1="80" y1="100" x2="1120" y2="100" stroke="url(#ar-border)" stroke-width="1" opacity="0.45" />
+
+  <!-- Connector traces between side panels and center diagram -->
+  <g stroke="#10b981" stroke-width="1.3" stroke-dasharray="5 5" opacity="0.52">
+    <line x1="322" y1="184" x2="360" y2="184" />
+    <line x1="322" y1="322" x2="360" y2="322" />
+    <line x1="322" y1="460" x2="360" y2="460" />
+    <line x1="840" y1="184" x2="878" y2="184" />
+    <line x1="840" y1="322" x2="878" y2="322" />
+    <line x1="840" y1="460" x2="878" y2="460" />
+  </g>
+  <g fill="#34d399" opacity="0.8">
+    <circle cx="322" cy="184" r="3" />
+    <circle cx="322" cy="322" r="3" />
+    <circle cx="322" cy="460" r="3" />
+    <circle cx="878" cy="184" r="3" />
+    <circle cx="878" cy="322" r="3" />
+    <circle cx="878" cy="460" r="3" />
+  </g>
+
+  <!-- LEFT COLUMN -->
+  <!-- Card 1: Backend Runtimes -->
+  <g>
+    <rect x="42" y="126" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#10b981" stroke-opacity="0.48" />
+    <circle cx="62" cy="150" r="4" fill="#10b981" />
+    <text x="74" y="154" fill="#34d399" font-size="12" font-weight="700" letter-spacing="1" class="mono">BACKEND &amp; RUNTIME</text>
+    <line x1="58" y1="165" x2="304" y2="165" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="62" y="185">▸  Java &amp; Spring Boot</text>
+      <text x="62" y="205">▸  Node.js &amp; Express.js</text>
+      <text x="62" y="225">▸  REST API Architecture</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Databases & ORM -->
+  <g>
+    <rect x="42" y="264" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#22d3ee" stroke-opacity="0.45" />
+    <circle cx="62" cy="288" r="4" fill="#22d3ee" />
+    <text x="74" y="292" fill="#67e8f9" font-size="12" font-weight="700" letter-spacing="1" class="mono">DATABASES &amp; ORM</text>
+    <line x1="58" y1="303" x2="304" y2="303" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="62" y="323">▸  PostgreSQL &amp; Supabase</text>
+      <text x="62" y="343">▸  MySQL &amp; Sequelize ORM</text>
+      <text x="62" y="363">▸  MongoDB (NoSQL)</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Languages & Frontend -->
+  <g>
+    <rect x="42" y="402" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#10b981" stroke-opacity="0.45" />
+    <circle cx="62" cy="426" r="4" fill="#10b981" />
+    <text x="74" y="430" fill="#6ee7b7" font-size="12" font-weight="700" letter-spacing="1" class="mono">LANGUAGES &amp; UI</text>
+    <line x1="58" y1="441" x2="304" y2="441" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="62" y="461">▸  JavaScript &amp; TypeScript</text>
+      <text x="62" y="481">▸  React.js &amp; Vite</text>
+      <text x="62" y="501">▸  Role-Based Dashboards</text>
+    </g>
+  </g>
+
+  <!-- CENTER: API PIPELINE & DATA FLOW -->
+  <g>
+    <rect x="360" y="126" width="480" height="392" rx="14" fill="#060c10" fill-opacity="0.96" stroke="#10b981" stroke-opacity="0.52" stroke-width="1.3" />
+    <text x="600" y="152" fill="#5eead4" font-size="11" font-weight="700" letter-spacing="2.2" text-anchor="middle" class="mono">REQUEST LIFECYCLE &amp; DATA FLOW</text>
+
+    <!-- Arrows -->
+    <g fill="none" stroke-width="1.8">
+      <path d="M600 214 V244" stroke="#22d3ee" marker-end="url(#ar-arrow-cyan)" />
+      <path d="M542 298 V318 H478 V340" stroke="#34d399" marker-end="url(#ar-arrow)" />
+      <path d="M658 298 V318 H722 V340" stroke="#34d399" marker-end="url(#ar-arrow)" />
+      <path d="M478 400 V426" stroke="#22d3ee" marker-end="url(#ar-arrow-cyan)" />
+      <path d="M722 400 V426" stroke="#22d3ee" marker-end="url(#ar-arrow-cyan)" />
+    </g>
+    <!-- Cross sync dashed line -->
+    <path d="M568 370 H632" stroke="#334155" stroke-width="1.1" stroke-dasharray="3 3" />
+
+    <!-- Tier 1: Client -->
+    <rect x="462" y="168" width="276" height="46" rx="10" fill="#0d1a21" stroke="#22d3ee" stroke-width="1.4" />
+    <text x="600" y="189" fill="#ecfeff" font-size="13" font-weight="700" text-anchor="middle" class="mono">Client Application</text>
+    <text x="600" y="205" fill="#67e8f9" font-size="10" text-anchor="middle" class="mono">React.js  ·  TypeScript  ·  JavaScript</text>
+
+    <!-- Tier 2: API Gateway & Auth -->
+    <rect x="434" y="248" width="332" height="50" rx="10" fill="#09211d" stroke="#10b981" stroke-width="1.6" />
+    <text x="600" y="270" fill="#ecfdf5" font-size="13" font-weight="700" text-anchor="middle" class="mono">REST API  ·  JWT Auth  ·  RBAC</text>
+    <text x="600" y="287" fill="#6ee7b7" font-size="10" text-anchor="middle" class="mono">Validation  ·  Middleware  ·  Role Authorization</text>
+
+    <!-- Tier 3: Services -->
+    <rect x="386" y="344" width="184" height="56" rx="10" fill="#0c1b1d" stroke="#10b981" stroke-width="1.4" />
+    <text x="478" y="368" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" class="mono">Spring Boot</text>
+    <text x="478" y="387" fill="#6ee7b7" font-size="10" text-anchor="middle" class="mono">Java  ·  Service Layer</text>
+
+    <rect x="630" y="344" width="184" height="56" rx="10" fill="#0c1b1d" stroke="#10b981" stroke-width="1.4" />
+    <text x="722" y="368" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" class="mono">Node.js / Express</text>
+    <text x="722" y="387" fill="#6ee7b7" font-size="10" text-anchor="middle" class="mono">Express  ·  Sequelize</text>
+
+    <!-- Tier 4: Persistence -->
+    <rect x="386" y="430" width="184" height="56" rx="10" fill="#0a161e" stroke="#22d3ee" stroke-width="1.4" />
+    <text x="478" y="454" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" class="mono">PostgreSQL</text>
+    <text x="478" y="473" fill="#67e8f9" font-size="10" text-anchor="middle" class="mono">Supabase  ·  Row Level Sec</text>
+
+    <rect x="630" y="430" width="184" height="56" rx="10" fill="#0a161e" stroke="#22d3ee" stroke-width="1.4" />
+    <text x="722" y="454" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" class="mono">MySQL / MongoDB</text>
+    <text x="722" y="473" fill="#67e8f9" font-size="10" text-anchor="middle" class="mono">Relational &amp; Document</text>
+
+    <!-- Pipeline caption -->
+    <text x="600" y="505" fill="#64748b" font-size="9.5" font-weight="600" letter-spacing="1.8" text-anchor="middle" class="mono">STATELESS AUTH  •  ACCESS CONTROL  •  STRUCTURED SCHEMAS</text>
+  </g>
+
+  <!-- RIGHT COLUMN -->
+  <!-- Card 4: Security & Auth -->
+  <g>
+    <rect x="878" y="126" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#10b981" stroke-opacity="0.48" />
+    <circle cx="898" cy="150" r="4" fill="#10b981" />
+    <text x="910" y="154" fill="#34d399" font-size="12" font-weight="700" letter-spacing="1" class="mono">SECURITY &amp; ACCESS</text>
+    <line x1="894" y1="165" x2="1140" y2="165" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="898" y="185">▸  JWT Authentication</text>
+      <text x="898" y="205">▸  Role-Based Authorization</text>
+      <text x="898" y="225">▸  PostgreSQL Row Level Sec</text>
+    </g>
+  </g>
+
+  <!-- Card 5: API Design Patterns -->
+  <g>
+    <rect x="878" y="264" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#22d3ee" stroke-opacity="0.45" />
+    <circle cx="898" cy="288" r="4" fill="#22d3ee" />
+    <text x="910" y="292" fill="#67e8f9" font-size="12" font-weight="700" letter-spacing="1" class="mono">SYSTEM PATTERNS</text>
+    <line x1="894" y1="303" x2="1140" y2="303" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="898" y="323">▸  Multi-Portal ERP Modules</text>
+      <text x="898" y="343">▸  CSV / Excel Bulk Import</text>
+      <text x="898" y="363">▸  Modular Service Routing</text>
+    </g>
+  </g>
+
+  <!-- Card 6: Engineering Workflow -->
+  <g>
+    <rect x="878" y="402" width="280" height="116" rx="12" fill="url(#ar-card)" stroke="#10b981" stroke-opacity="0.45" />
+    <circle cx="898" cy="426" r="4" fill="#10b981" />
+    <text x="910" y="430" fill="#6ee7b7" font-size="12" font-weight="700" letter-spacing="1" class="mono">VERSION CONTROL</text>
+    <line x1="894" y1="441" x2="1140" y2="441" stroke="#1e293b" stroke-width="1" />
+    <g fill="#cbd5e1" font-size="11.5" class="mono">
+      <text x="898" y="461">▸  Git Branching &amp; PRs</text>
+      <text x="898" y="481">▸  GitHub Collaboration</text>
+      <text x="898" y="501">▸  GitHub Actions Automation</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+name: Generate GitHub Contribution Snake
+
+on:
+  # Runs daily at 00:17 UTC (slightly offset from 00:00 to avoid peak congestion)
+  schedule:
+    - cron: "17 0 * * *"
+  # Allows manual execution from the Actions tab
+  workflow_dispatch:
+  # Re-runs automatically when this workflow file is updated on main
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    name: Generate and publish snake SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate GitHub contribution snake SVGs (light & dark)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: sumaanshcodes
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish generated SVGs to the output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true

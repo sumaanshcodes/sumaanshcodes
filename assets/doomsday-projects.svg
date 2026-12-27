@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Featured Projects — Doomsday Mission Dossiers">
+  <defs>
+    <linearGradient id="pd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030706"/>
+      <stop offset="50%" stop-color="#050f0c"/>
+      <stop offset="100%" stop-color="#030706"/>
+    </linearGradient>
+    <pattern id="pd-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#00ff7f" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <path d="M 20 2 H 1180 L 1198 20 V 310 L 1180 328 H 20 L 2 310 V 20 Z" fill="url(#pd-bg)"/>
+  <path d="M 20 2 H 1180 L 1198 20 V 310 L 1180 328 H 20 L 2 310 V 20 Z" fill="url(#pd-dots)"/>
+  <path d="M 20 2 H 1180 L 1198 20 V 310 L 1180 328 H 20 L 2 310 V 20 Z" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.4"/>
+  
+    <g>
+      <path d="M 46 26 H 386 L 400 40 V 290 L 386 304 H 46 L 32 290 V 40 Z" fill="#06120e" fill-opacity="0.95" stroke="#00ff7f" stroke-opacity="0.48" stroke-width="1.4"/>
+      <rect x="50" y="26" width="110" height="3" fill="#00ff7f">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Header -->
+      <text x="50" y="54" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.4">DOSSIER 01</text>
+      <rect x="326" y="40" width="56" height="20" rx="10" fill="#00ff7f" fill-opacity="0.14" stroke="#00ff7f" stroke-opacity="0.65"/>
+      <circle cx="338" cy="50" r="2.6" fill="#00ff7f"/>
+      <text x="361" y="53.5" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">LIVE</text>
+
+      <!-- Title -->
+      <text x="50" y="92" fill="#f8fafc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">SRPS — School ERP</text>
+      <text x="50" y="114" fill="#94a3b8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Role-Based Management System</text>
+
+      <!-- Stack Chips -->
+      
+      <rect x="50" y="132" width="50" height="20" rx="4" fill="#0b1d17" stroke="#00ff7f" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="75" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">React</text>
+      <rect x="106" y="132" width="43" height="20" rx="4" fill="#0b1d17" stroke="#00ff7f" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="127.5" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Vite</text>
+      <rect x="155" y="132" width="81" height="20" rx="4" fill="#0b1d17" stroke="#00ff7f" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="195.5" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">TypeScript</text>
+      <rect x="242" y="132" width="68" height="20" rx="4" fill="#0b1d17" stroke="#00ff7f" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="276" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Supabase</text>
+      <rect x="316" y="132" width="81" height="20" rx="4" fill="#0b1d17" stroke="#00ff7f" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="356.5" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">PostgreSQL</text>
+
+      <line x1="50" y1="164" x2="382" y2="164" stroke="#00ff7f" stroke-opacity="0.2"/>
+
+      <!-- Bullet Highlights -->
+      
+      <polygon points="50,176 56,180 50,184" fill="#00ff7f"/>
+      <text x="64" y="184" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">5 role portals: SuperAdmin to Faculty</text>
+      <polygon points="50,198 56,202 50,206" fill="#00ff7f"/>
+      <text x="64" y="206" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Fees, attendance, payroll &amp; timetable</text>
+      <polygon points="50,220 56,224 50,228" fill="#00ff7f"/>
+      <text x="64" y="228" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">PostgreSQL schema + Row Level Sec</text>
+      <polygon points="50,242 56,246 50,250" fill="#00ff7f"/>
+      <text x="64" y="250" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Session enrollment &amp; CSV bulk import</text>
+
+      <!-- Bottom Footer Bar -->
+      <line x1="50" y1="266" x2="382" y2="266" stroke="#1e293b"/>
+      <text x="50" y="288" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600">srps-website-psi.vercel.app ↗</text>
+    </g>
+
+    <g>
+      <path d="M 430 26 H 770 L 784 40 V 290 L 770 304 H 430 L 416 290 V 40 Z" fill="#06120e" fill-opacity="0.95" stroke="#a3e635" stroke-opacity="0.48" stroke-width="1.4"/>
+      <rect x="434" y="26" width="110" height="3" fill="#a3e635">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Header -->
+      <text x="434" y="54" fill="#a3e635" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.4">DOSSIER 02</text>
+      <rect x="710" y="40" width="56" height="20" rx="10" fill="#a3e635" fill-opacity="0.14" stroke="#a3e635" stroke-opacity="0.65"/>
+      <circle cx="722" cy="50" r="2.6" fill="#a3e635"/>
+      <text x="745" y="53.5" fill="#a3e635" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">REPO</text>
+
+      <!-- Title -->
+      <text x="434" y="92" fill="#f8fafc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">CoachCode.ai</text>
+      <text x="434" y="114" fill="#94a3b8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Placement Preparation Platform</text>
+
+      <!-- Stack Chips -->
+      
+      <rect x="434" y="132" width="50" height="20" rx="4" fill="#0b1d17" stroke="#a3e635" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="459" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">React</text>
+      <rect x="490" y="132" width="62" height="20" rx="4" fill="#0b1d17" stroke="#a3e635" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="521" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Node.js</text>
+      <rect x="558" y="132" width="62" height="20" rx="4" fill="#0b1d17" stroke="#a3e635" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="589" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Express</text>
+      <rect x="626" y="132" width="50" height="20" rx="4" fill="#0b1d17" stroke="#a3e635" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="651" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">MySQL</text>
+      <rect x="682" y="132" width="75" height="20" rx="4" fill="#0b1d17" stroke="#a3e635" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="719.5" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Sequelize</text>
+
+      <line x1="434" y1="164" x2="766" y2="164" stroke="#a3e635" stroke-opacity="0.2"/>
+
+      <!-- Bullet Highlights -->
+      
+      <polygon points="434,176 440,180 434,184" fill="#a3e635"/>
+      <text x="448" y="184" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Backend architecture &amp; REST APIs</text>
+      <polygon points="434,198 440,202 434,206" fill="#a3e635"/>
+      <text x="448" y="206" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">JWT auth &amp; role-based authorization</text>
+      <polygon points="434,220 440,224 434,228" fill="#a3e635"/>
+      <text x="448" y="228" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Student, Faculty &amp; Admin modules</text>
+      <polygon points="434,242 440,246 434,250" fill="#a3e635"/>
+      <text x="448" y="250" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Resources, coding &amp; assessments</text>
+
+      <!-- Bottom Footer Bar -->
+      <line x1="434" y1="266" x2="766" y2="266" stroke="#1e293b"/>
+      <text x="434" y="288" fill="#a3e635" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600">github.com/sumaanshcodes/CoachCode.ai ↗</text>
+    </g>
+
+    <g>
+      <path d="M 814 26 H 1154 L 1168 40 V 290 L 1154 304 H 814 L 800 290 V 40 Z" fill="#06120e" fill-opacity="0.95" stroke="#a855f7" stroke-opacity="0.48" stroke-width="1.4"/>
+      <rect x="818" y="26" width="110" height="3" fill="#a855f7">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Header -->
+      <text x="818" y="54" fill="#a855f7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.4">DOSSIER 03</text>
+      <rect x="1094" y="40" width="56" height="20" rx="10" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.65"/>
+      <circle cx="1106" cy="50" r="2.6" fill="#c084fc"/>
+      <text x="1129" y="53.5" fill="#c084fc" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">REPO</text>
+
+      <!-- Title -->
+      <text x="818" y="92" fill="#f8fafc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">MediStock</text>
+      <text x="818" y="114" fill="#94a3b8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Medicine Inventory &amp; Billing</text>
+
+      <!-- Stack Chips -->
+      
+      <rect x="818" y="132" width="68" height="20" rx="4" fill="#0b1d17" stroke="#a855f7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="852" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">React.js</text>
+      <rect x="892" y="132" width="62" height="20" rx="4" fill="#0b1d17" stroke="#a855f7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="923" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Node.js</text>
+      <rect x="960" y="132" width="62" height="20" rx="4" fill="#0b1d17" stroke="#a855f7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="991" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Express</text>
+      <rect x="1028" y="132" width="50" height="20" rx="4" fill="#0b1d17" stroke="#a855f7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="1053" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">MySQL</text>
+      <rect x="1084" y="132" width="62" height="20" rx="4" fill="#0b1d17" stroke="#a855f7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="1115" y="145.5" fill="#d1fae5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600" text-anchor="middle">Barcode</text>
+
+      <line x1="818" y1="164" x2="1150" y2="164" stroke="#a855f7" stroke-opacity="0.2"/>
+
+      <!-- Bullet Highlights -->
+      
+      <polygon points="818,176 824,180 818,184" fill="#a855f7"/>
+      <text x="832" y="184" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Inventory &amp; expiry alert management</text>
+      <polygon points="818,198 824,202 818,206" fill="#a855f7"/>
+      <text x="832" y="206" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Barcode scan &amp; automated reordering</text>
+      <polygon points="818,220 824,224 818,228" fill="#a855f7"/>
+      <text x="832" y="228" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Alternative suggestions &amp; billing</text>
+      <polygon points="818,242 824,246 818,250" fill="#a855f7"/>
+      <text x="832" y="250" fill="#cbd5e1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">OCR upload, voice search &amp; WhatsApp</text>
+
+      <!-- Bottom Footer Bar -->
+      <line x1="818" y1="266" x2="1150" y2="266" stroke="#1e293b"/>
+      <text x="818" y="288" fill="#a855f7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600">github.com/sumaanshcodes/MediStock ↗</text>
+    </g>
+</svg>

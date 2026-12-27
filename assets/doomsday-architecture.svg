@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Backend Architecture — Doomsday Systems Matrix">
+  <defs>
+    <linearGradient id="am-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030706"/>
+      <stop offset="50%" stop-color="#06120e"/>
+      <stop offset="100%" stop-color="#030706"/>
+    </linearGradient>
+    <radialGradient id="am-center-glow" cx="50%" cy="52%" r="34%">
+      <stop offset="0%" stop-color="#00ff7f" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#10b981" stop-opacity="0.1"/>
+      <stop offset="72%" stop-color="#7c3aed" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#030706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="am-title" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <linearGradient id="am-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff7f" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#1f3d32" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00ff7f" stop-opacity="0.78"/>
+    </linearGradient>
+    <pattern id="am-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10b981" stroke-opacity="0.055" stroke-width="0.8"/>
+    </pattern>
+    <filter id="am-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="am-clip">
+      <path d="M 24 2 H 1176 L 1198 24 V 536 L 1176 558 H 24 L 2 536 V 24 Z"/>
+    </clipPath>
+    <style>
+      .am-spin1 { transform-origin: 600px 294px; animation: amRot 24s linear infinite; }
+      .am-spin2 { transform-origin: 600px 294px; animation: amRotRev 16s linear infinite; }
+      .am-pulse { transform-origin: 600px 294px; animation: amPulse 3.2s ease-in-out infinite; }
+      @keyframes amRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes amRotRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes amPulse { 0%, 100% { transform: scale(1); opacity: 0.92; } 50% { transform: scale(1.06); opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#am-clip)">
+    <rect width="1200" height="560" fill="url(#am-bg)"/>
+    <rect width="1200" height="560" fill="url(#am-grid)"/>
+    <rect width="1200" height="560" fill="url(#am-center-glow)"/>
+
+    <!-- Border & Brackets -->
+    <path d="M 24 2 H 1176 L 1198 24 V 536 L 1176 558 H 24 L 2 536 V 24 Z" fill="none" stroke="url(#am-border)" stroke-width="2"/>
+    
+  <g fill="none" stroke="#00ff7f" stroke-width="2.4" stroke-linecap="square" opacity="0.92">
+    <path d="M 12 42 V 22 L 22 12 H 42" />
+    <path d="M 1158 12 H 1178 L 1188 22 V 42" />
+    <path d="M 12 518 V 538 L 22 548 H 42" />
+    <path d="M 1158 548 H 1178 L 1188 538 V 518" />
+  </g>
+  <g fill="#00ff7f" opacity="0.9">
+    <circle cx="49" cy="12" r="1.8" />
+    <circle cx="1151" cy="12" r="1.8" />
+    <circle cx="49" cy="548" r="1.8" />
+    <circle cx="1151" cy="548" r="1.8" />
+  </g>
+
+    <!-- Top Header -->
+    <g text-anchor="middle">
+      <text x="600" y="54" fill="#00ff7f" opacity="0.22" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="4.5" filter="url(#am-glow)">BACKEND ARCHITECTURE</text>
+      <text x="600" y="54" fill="url(#am-title)" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="4.5">BACKEND ARCHITECTURE</text>
+      <text x="600" y="77" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="600" letter-spacing="2.4">JAVA  /  SPRING BOOT  /  NODE.JS  /  EXPRESS.JS  /  REST APIS  /  POSTGRESQL  /  SECURITY</text>
+      <line x1="120" y1="90" x2="1080" y2="90" stroke="#00ff7f" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="520" y="88.5" width="160" height="3" rx="1.5" fill="#00ff7f" opacity="0.8"/>
+    </g>
+
+    <!-- Animated Signal Traces -->
+    
+    <path id="tr-0" d="M 348 166 H 416 L 478 232" fill="none" stroke="#00ff7f" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 348 166 H 416 L 478 232" fill="none" stroke="#00ff7f" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#00ff7f" filter="url(#am-glow)">
+      <animateMotion dur="2.8s" repeatCount="indefinite" path="M 348 166 H 416 L 478 232"/>
+    </circle>
+    
+    <path id="tr-1" d="M 348 292 H 442" fill="none" stroke="#a3e635" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 348 292 H 442" fill="none" stroke="#a3e635" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.3s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#a3e635" filter="url(#am-glow)">
+      <animateMotion dur="2.3s" repeatCount="indefinite" path="M 348 292 H 442"/>
+    </circle>
+    
+    <path id="tr-2" d="M 348 418 H 416 L 478 356" fill="none" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 348 418 H 416 L 478 356" fill="none" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="3.1s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#34d399" filter="url(#am-glow)">
+      <animateMotion dur="3.1s" repeatCount="indefinite" path="M 348 418 H 416 L 478 356"/>
+    </circle>
+    
+    <path id="tr-3" d="M 852 166 H 784 L 722 232" fill="none" stroke="#00ff7f" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 852 166 H 784 L 722 232" fill="none" stroke="#00ff7f" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.9s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#00ff7f" filter="url(#am-glow)">
+      <animateMotion dur="2.9s" repeatCount="indefinite" path="M 852 166 H 784 L 722 232"/>
+    </circle>
+    
+    <path id="tr-4" d="M 852 292 H 758" fill="none" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 852 292 H 758" fill="none" stroke="#a855f7" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#a855f7" filter="url(#am-glow)">
+      <animateMotion dur="2.5s" repeatCount="indefinite" path="M 852 292 H 758"/>
+    </circle>
+    
+    <path id="tr-5" d="M 852 418 H 784 L 722 356" fill="none" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 852 418 H 784 L 722 356" fill="none" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.4" fill="#34d399" filter="url(#am-glow)">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 852 418 H 784 L 722 356"/>
+    </circle>
+
+    <!-- Central Doomsday Reactor / Neural Core -->
+    <g>
+      <circle cx="600" cy="294" r="154" fill="none" stroke="#00ff7f" stroke-opacity="0.16" stroke-width="1"/>
+      <g class="am-spin1">
+        <circle cx="600" cy="294" r="144" fill="none" stroke="#00ff7f" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="18 10 4 10"/>
+        <circle cx="600" cy="150" r="3.5" fill="#a3e635"/>
+        <circle cx="600" cy="438" r="3.5" fill="#00ff7f"/>
+      </g>
+      <g class="am-spin2">
+        <circle cx="600" cy="294" r="126" fill="none" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1.4" stroke-dasharray="36 18"/>
+      </g>
+      <polygon points="714.00,294.00 657.00,392.73 543.00,392.73 486.00,294.00 543.00,195.27 657.00,195.27" fill="#04110c" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+
+      <!-- Lattice Web & Nodes -->
+      <line x1="706.0" y1="294.0" x2="658.9" y2="260.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="706.0" y1="294.0" x2="658.9" y2="328.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="691.8" y1="347.0" x2="658.9" y2="260.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="691.8" y1="347.0" x2="658.9" y2="328.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="653.0" y1="385.8" x2="658.9" y2="328.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="653.0" y1="385.8" x2="600.0" y2="362.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="600.0" y1="400.0" x2="658.9" y2="328.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="600.0" y1="400.0" x2="600.0" y2="362.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="547.0" y1="385.8" x2="600.0" y2="362.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="547.0" y1="385.8" x2="541.1" y2="328.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="508.2" y1="347.0" x2="600.0" y2="362.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="508.2" y1="347.0" x2="541.1" y2="328.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="494.0" y1="294.0" x2="541.1" y2="328.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="494.0" y1="294.0" x2="541.1" y2="260.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="508.2" y1="241.0" x2="541.1" y2="328.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="508.2" y1="241.0" x2="541.1" y2="260.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="547.0" y1="202.2" x2="541.1" y2="260.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="547.0" y1="202.2" x2="600.0" y2="226.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="600.0" y1="188.0" x2="541.1" y2="260.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="600.0" y1="188.0" x2="600.0" y2="226.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="653.0" y1="202.2" x2="600.0" y2="226.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="653.0" y1="202.2" x2="658.9" y2="260.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/><line x1="691.8" y1="241.0" x2="600.0" y2="226.0" stroke="#00ff7f" stroke-opacity="0.18" stroke-width="0.9"/><line x1="691.8" y1="241.0" x2="658.9" y2="260.0" stroke="#10b981" stroke-opacity="0.14" stroke-width="0.8"/>
+      <circle cx="706.0" cy="294.0" r="2.8" fill="#a855f7"/><circle cx="691.8" cy="347.0" r="2.8" fill="#00ff7f"/><circle cx="653.0" cy="385.8" r="2.8" fill="#a3e635"/><circle cx="600.0" cy="400.0" r="2.8" fill="#a855f7"/><circle cx="547.0" cy="385.8" r="2.8" fill="#a3e635"/><circle cx="508.2" cy="347.0" r="2.8" fill="#00ff7f"/><circle cx="494.0" cy="294.0" r="2.8" fill="#a855f7"/><circle cx="508.2" cy="241.0" r="2.8" fill="#00ff7f"/><circle cx="547.0" cy="202.2" r="2.8" fill="#a3e635"/><circle cx="600.0" cy="188.0" r="2.8" fill="#a855f7"/><circle cx="653.0" cy="202.2" r="2.8" fill="#a3e635"/><circle cx="691.8" cy="241.0" r="2.8" fill="#00ff7f"/>
+
+      <!-- Central Core Emblem -->
+      <g class="am-pulse">
+        <polygon points="653.69,263.00 653.69,325.00 600.00,356.00 546.31,325.00 546.31,263.00 600.00,232.00" fill="#061c14" stroke="#00ff7f" stroke-width="2.6" filter="url(#am-glow)"/>
+        <polygon points="643.30,269.00 643.30,319.00 600.00,344.00 556.70,319.00 556.70,269.00 600.00,244.00" fill="#04130d" stroke="#a3e635" stroke-opacity="0.6" stroke-width="1"/>
+        <text x="600" y="290" fill="#ffffff" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="800" text-anchor="middle">&lt;/&gt;</text>
+        <text x="600" y="311" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" text-anchor="middle">API CORE</text>
+        <text x="600" y="324" fill="#94a3b8" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" letter-spacing="1" text-anchor="middle">JWT · RBAC</text>
+      </g>
+
+      <!-- Top/Bottom Reactor Labels -->
+      <path d="M 521 114 H 679 L 684 119 V 131 L 679 136 H 521 L 516 131 V 119 Z" fill="#071a13" stroke="#00ff7f" stroke-opacity="0.5"/>
+      <text x="600" y="129" fill="#86efac" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" letter-spacing="1.2" text-anchor="middle">REQUEST LIFECYCLE</text>
+
+      <path d="M 517 452 H 683 L 688 457 V 469 L 683 474 H 517 L 512 469 V 457 Z" fill="#071a13" stroke="#a855f7" stroke-opacity="0.55"/>
+      <text x="600" y="467" fill="#d8b4fe" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" letter-spacing="1.2" text-anchor="middle">200 OK · ZERO TRUST</text>
+    </g>
+
+    <!-- Left & Right 3-Card Columns -->
+    
+    <g>
+      <path d="M 56 112 H 336 L 348 124 V 208 L 336 220 H 56 L 44 208 V 124 Z" fill="#06120e" fill-opacity="0.92" stroke="#00ff7f" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 56 113 H 336 L 347 124 V 128 L 336 139 H 56 L 45 128 V 124 Z" fill="#00ff7f" fill-opacity="0.06"/>
+      <line x1="58" y1="161" x2="334" y2="161" stroke="#00ff7f" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="44" y="130" width="3" height="72" fill="#00ff7f" opacity="0.85"/>
+      <text x="62" y="130" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 01 // RUNTIME</text>
+      <text x="62" y="152" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">CORE BACKEND</text>
+      <g transform="translate(306,133)" fill="none" stroke="#00ff7f" stroke-width="1.5">
+        <rect x="0" y="0" width="22" height="7" rx="1.5"/><rect x="0" y="10" width="22" height="7" rx="1.5"/>
+        <circle cx="4.5" cy="3.5" r="1" fill="#00ff7f"/><circle cx="4.5" cy="13.5" r="1" fill="#00ff7f"/>
+        <line x1="9" y1="3.5" x2="18" y2="3.5"/><line x1="9" y1="13.5" x2="18" y2="13.5"/>
+      </g>
+      
+      <polygon points="62,172 67,175 62,178" fill="#00ff7f" opacity="0.9"/>
+      <text x="74" y="178.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Java &amp; Spring Boot Services</text>
+    
+      <polygon points="62,188 67,191 62,194" fill="#00ff7f" opacity="0.9"/>
+      <text x="74" y="194.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Node.js &amp; Express.js APIs</text>
+    
+      <polygon points="62,204 67,207 62,210" fill="#00ff7f" opacity="0.9"/>
+      <text x="74" y="210.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Structured REST Architecture</text>
+    
+    </g>
+
+    <g>
+      <path d="M 56 238 H 336 L 348 250 V 334 L 336 346 H 56 L 44 334 V 250 Z" fill="#06120e" fill-opacity="0.92" stroke="#a3e635" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 56 239 H 336 L 347 250 V 254 L 336 265 H 56 L 45 254 V 250 Z" fill="#a3e635" fill-opacity="0.06"/>
+      <line x1="58" y1="287" x2="334" y2="287" stroke="#a3e635" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="44" y="256" width="3" height="72" fill="#a3e635" opacity="0.85"/>
+      <text x="62" y="256" fill="#a3e635" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 02 // STORAGE</text>
+      <text x="62" y="278" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">DATA &amp; ORM</text>
+      <g transform="translate(306,259)" fill="none" stroke="#a3e635" stroke-width="1.5">
+        <ellipse cx="11" cy="4" rx="10" ry="3.2"/>
+        <path d="M1 4 V14 C1 16 5.5 17.2 11 17.2 C16.5 17.2 21 16 21 14 V4"/>
+        <path d="M1 9 C1 11 5.5 12.2 11 12.2 C16.5 12.2 21 11 21 9"/>
+      </g>
+      
+      <polygon points="62,298 67,301 62,304" fill="#a3e635" opacity="0.9"/>
+      <text x="74" y="304.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">PostgreSQL &amp; Supabase RLS</text>
+    
+      <polygon points="62,314 67,317 62,320" fill="#a3e635" opacity="0.9"/>
+      <text x="74" y="320.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">MySQL &amp; Sequelize ORM</text>
+    
+      <polygon points="62,330 67,333 62,336" fill="#a3e635" opacity="0.9"/>
+      <text x="74" y="336.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">MongoDB Document Store</text>
+    
+    </g>
+
+    <g>
+      <path d="M 56 364 H 336 L 348 376 V 460 L 336 472 H 56 L 44 460 V 376 Z" fill="#06120e" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 56 365 H 336 L 347 376 V 380 L 336 391 H 56 L 45 380 V 376 Z" fill="#34d399" fill-opacity="0.06"/>
+      <line x1="58" y1="413" x2="334" y2="413" stroke="#34d399" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="44" y="382" width="3" height="72" fill="#34d399" opacity="0.85"/>
+      <text x="62" y="382" fill="#34d399" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 03 // INTERFACE</text>
+      <text x="62" y="404" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">FRONTEND &amp; TYPES</text>
+      <g transform="translate(306,385)" fill="none" stroke="#34d399" stroke-width="1.5">
+        <rect x="0" y="1" width="22" height="16" rx="2"/>
+        <line x1="0" y1="6" x2="22" y2="6"/>
+        <polyline points="7,10.5 4.5,12.5 7,14.5"/><polyline points="15,10.5 17.5,12.5 15,14.5"/>
+      </g>
+      
+      <polygon points="62,424 67,427 62,430" fill="#34d399" opacity="0.9"/>
+      <text x="74" y="430.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">React.js &amp; Vite Applications</text>
+    
+      <polygon points="62,440 67,443 62,446" fill="#34d399" opacity="0.9"/>
+      <text x="74" y="446.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">TypeScript &amp; JavaScript</text>
+    
+      <polygon points="62,456 67,459 62,462" fill="#34d399" opacity="0.9"/>
+      <text x="74" y="462.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Multi-Portal Role Dashboards</text>
+    
+    </g>
+    
+    <g>
+      <path d="M 864 112 H 1144 L 1156 124 V 208 L 1144 220 H 864 L 852 208 V 124 Z" fill="#06120e" fill-opacity="0.92" stroke="#00ff7f" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 864 113 H 1144 L 1155 124 V 128 L 1144 139 H 864 L 853 128 V 124 Z" fill="#00ff7f" fill-opacity="0.06"/>
+      <line x1="866" y1="161" x2="1142" y2="161" stroke="#00ff7f" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="1153" y="130" width="3" height="72" fill="#00ff7f" opacity="0.85"/>
+      <text x="870" y="130" fill="#00ff7f" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 04 // DEFENSE</text>
+      <text x="870" y="152" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">SECURITY &amp; AUTH</text>
+      <g transform="translate(1114,133)" fill="none" stroke="#00ff7f" stroke-width="1.5">
+        <path d="M11 0 L20 3.5 V9.5 C20 14 15.8 17.5 11 19 C6.2 17.5 2 14 2 9.5 V3.5 Z"/>
+        <polyline points="7,9.5 10,12.5 15.5,7"/>
+      </g>
+      
+      <polygon points="870,172 875,175 870,178" fill="#00ff7f" opacity="0.9"/>
+      <text x="882" y="178.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">JWT Stateless Authentication</text>
+    
+      <polygon points="870,188 875,191 870,194" fill="#00ff7f" opacity="0.9"/>
+      <text x="882" y="194.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Role-Based Access Control</text>
+    
+      <polygon points="870,204 875,207 870,210" fill="#00ff7f" opacity="0.9"/>
+      <text x="882" y="210.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">PostgreSQL Row Level Sec</text>
+    
+    </g>
+
+    <g>
+      <path d="M 864 238 H 1144 L 1156 250 V 334 L 1144 346 H 864 L 852 334 V 250 Z" fill="#06120e" fill-opacity="0.92" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 864 239 H 1144 L 1155 250 V 254 L 1144 265 H 864 L 853 254 V 250 Z" fill="#a855f7" fill-opacity="0.06"/>
+      <line x1="866" y1="287" x2="1142" y2="287" stroke="#a855f7" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="1153" y="256" width="3" height="72" fill="#a855f7" opacity="0.85"/>
+      <text x="870" y="256" fill="#a855f7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 05 // SYSTEMS</text>
+      <text x="870" y="278" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">ERP &amp; WORKFLOWS</text>
+      <g transform="translate(1114,259)" fill="none" stroke="#a855f7" stroke-width="1.5">
+        <rect x="1" y="1" width="8" height="6" rx="1"/><rect x="13" y="11" width="8" height="6" rx="1"/>
+        <rect x="13" y="1" width="8" height="6" rx="1"/>
+        <path d="M9 4 H13 M9 4 V14 H13"/>
+      </g>
+      
+      <polygon points="870,298 875,301 870,304" fill="#a855f7" opacity="0.9"/>
+      <text x="882" y="304.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Multi-Role School ERP Core</text>
+    
+      <polygon points="870,314 875,317 870,320" fill="#a855f7" opacity="0.9"/>
+      <text x="882" y="320.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Bulk Excel / CSV Validation</text>
+    
+      <polygon points="870,330 875,333 870,336" fill="#a855f7" opacity="0.9"/>
+      <text x="882" y="336.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">OCR &amp; Barcode Automation</text>
+    
+    </g>
+
+    <g>
+      <path d="M 864 364 H 1144 L 1156 376 V 460 L 1144 472 H 864 L 852 460 V 376 Z" fill="#06120e" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.25"/>
+      <path d="M 864 365 H 1144 L 1155 376 V 380 L 1144 391 H 864 L 853 380 V 376 Z" fill="#34d399" fill-opacity="0.06"/>
+      <line x1="866" y1="413" x2="1142" y2="413" stroke="#34d399" stroke-opacity="0.2" stroke-width="1"/>
+      <rect x="1153" y="382" width="3" height="72" fill="#34d399" opacity="0.85"/>
+      <text x="870" y="382" fill="#34d399" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="700" letter-spacing="1.2" opacity="0.88">LAYER 06 // COMMAND</text>
+      <text x="870" y="404" fill="#f0fdf4" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.8">OPS &amp; LEADERSHIP</text>
+      <g transform="translate(1114,385)" fill="none" stroke="#34d399" stroke-width="1.5">
+      <circle cx="5" cy="4" r="2.5"/><circle cx="17" cy="4" r="2.5"/><circle cx="11" cy="15" r="2.5"/>
+      <path d="M5 6.5 V9 C5 11 7 12.5 9.2 13.5 M17 6.5 V9 C17 11 15 12.5 12.8 13.5"/>
+    </g>
+      
+      <polygon points="870,424 875,427 870,430" fill="#34d399" opacity="0.9"/>
+      <text x="882" y="430.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Git Branching &amp; PR Reviews</text>
+    
+      <polygon points="870,440 875,443 870,446" fill="#34d399" opacity="0.9"/>
+      <text x="882" y="446.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">GitHub Actions Workflows</text>
+    
+      <polygon points="870,456 875,459 870,462" fill="#34d399" opacity="0.9"/>
+      <text x="882" y="462.5" fill="#d1e7dd" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500">Hack4Tech Tech Team Lead</text>
+    
+    </g>
+
+    <!-- Bottom HUD Telemetry Bar -->
+    <line x1="44" y1="504" x2="1156" y2="504" stroke="#00ff7f" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="50" y="532" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.3">● LATVERIA.SYS // ARCHITECTURE ONLINE</text>
+    <rect x="480" y="526" width="4" height="4" rx="1.5" fill="#a3e635" opacity="0.72">
+      <animate attributeName="height" values="4;14;4" dur="0.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="526;521;526" dur="0.90s" repeatCount="indefinite"/>
+    </rect><rect x="490" y="522.5" width="4" height="11" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="11;7;11" dur="1.08s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="522.5;524.5;522.5" dur="1.08s" repeatCount="indefinite"/>
+    </rect><rect x="500" y="520" width="4" height="16" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="16;3;16" dur="1.26s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520;526.5;520" dur="1.26s" repeatCount="indefinite"/>
+    </rect><rect x="510" y="520.5" width="4" height="15" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="15;3;15" dur="1.44s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520.5;526.5;520.5" dur="1.44s" repeatCount="indefinite"/>
+    </rect><rect x="520" y="523" width="4" height="10" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="10;8;10" dur="1.62s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="523;524;523" dur="1.62s" repeatCount="indefinite"/>
+    </rect><rect x="530" y="525.5" width="4" height="5" rx="1.5" fill="#a3e635" opacity="0.72">
+      <animate attributeName="height" values="5;13;5" dur="1.80s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="525.5;521.5;525.5" dur="1.80s" repeatCount="indefinite"/>
+    </rect><rect x="540" y="522" width="4" height="12" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="12;6;12" dur="0.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="522;525;522" dur="0.90s" repeatCount="indefinite"/>
+    </rect><rect x="550" y="520" width="4" height="16" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="16;3;16" dur="1.08s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520;526.5;520" dur="1.08s" repeatCount="indefinite"/>
+    </rect><rect x="560" y="520.5" width="4" height="15" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="15;3;15" dur="1.26s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520.5;526.5;520.5" dur="1.26s" repeatCount="indefinite"/>
+    </rect><rect x="570" y="523.5" width="4" height="9" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="9;9;9" dur="1.44s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="523.5;523.5;523.5" dur="1.44s" repeatCount="indefinite"/>
+    </rect><rect x="580" y="524.5" width="4" height="7" rx="1.5" fill="#a3e635" opacity="0.72">
+      <animate attributeName="height" values="7;11;7" dur="1.62s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="524.5;522.5;524.5" dur="1.62s" repeatCount="indefinite"/>
+    </rect><rect x="590" y="521.5" width="4" height="13" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="13;5;13" dur="1.80s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="521.5;525.5;521.5" dur="1.80s" repeatCount="indefinite"/>
+    </rect><rect x="600" y="520" width="4" height="16" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="16;3;16" dur="0.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520;526.5;520" dur="0.90s" repeatCount="indefinite"/>
+    </rect><rect x="610" y="521" width="4" height="14" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="14;4;14" dur="1.08s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="521;526;521" dur="1.08s" repeatCount="indefinite"/>
+    </rect><rect x="620" y="524" width="4" height="8" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="8;10;8" dur="1.26s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="524;523;524" dur="1.26s" repeatCount="indefinite"/>
+    </rect><rect x="630" y="524" width="4" height="8" rx="1.5" fill="#a3e635" opacity="0.72">
+      <animate attributeName="height" values="8;10;8" dur="1.44s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="524;523;524" dur="1.44s" repeatCount="indefinite"/>
+    </rect><rect x="640" y="521" width="4" height="14" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="14;4;14" dur="1.62s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="521;526;521" dur="1.62s" repeatCount="indefinite"/>
+    </rect><rect x="650" y="520" width="4" height="16" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="16;3;16" dur="1.80s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520;526.5;520" dur="1.80s" repeatCount="indefinite"/>
+    </rect><rect x="660" y="521.5" width="4" height="13" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="13;5;13" dur="0.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="521.5;525.5;521.5" dur="0.90s" repeatCount="indefinite"/>
+    </rect><rect x="670" y="524.5" width="4" height="7" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="7;11;7" dur="1.08s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="524.5;522.5;524.5" dur="1.08s" repeatCount="indefinite"/>
+    </rect><rect x="680" y="523.5" width="4" height="9" rx="1.5" fill="#a3e635" opacity="0.72">
+      <animate attributeName="height" values="9;9;9" dur="1.26s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="523.5;523.5;523.5" dur="1.26s" repeatCount="indefinite"/>
+    </rect><rect x="690" y="520.5" width="4" height="15" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="15;3;15" dur="1.44s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520.5;526.5;520.5" dur="1.44s" repeatCount="indefinite"/>
+    </rect><rect x="700" y="520" width="4" height="16" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="16;3;16" dur="1.62s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="520;526.5;520" dur="1.62s" repeatCount="indefinite"/>
+    </rect><rect x="710" y="522" width="4" height="12" rx="1.5" fill="#00ff7f" opacity="0.72">
+      <animate attributeName="height" values="12;6;12" dur="1.80s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="522;525;522" dur="1.80s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1150" y="532" fill="#86efac" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="end">AUTH: JWT+RBAC  ·  DB: POSTGRES / MYSQL</text>
+  </g>
+</svg>

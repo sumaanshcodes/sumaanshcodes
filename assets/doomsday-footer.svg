@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 106" width="1200" height="106" role="img" aria-label="Doomsday Transmission Footer">
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030706"/>
+      <stop offset="50%" stop-color="#071912"/>
+      <stop offset="100%" stop-color="#030706"/>
+    </linearGradient>
+    <linearGradient id="ft-wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff7f" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#00ff7f" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="ft-wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#a3e635" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00ff7f" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="ft-clip">
+      <path d="M 18 2 H 1182 L 1198 18 V 88 L 1182 104 H 18 L 2 88 V 18 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="106" fill="url(#ft-bg)"/>
+    <path d="M 0 78 Q 150 58 300 78 T 600 78 T 900 78 T 1200 78 V 106 H 0 Z" fill="url(#ft-wave1)">
+      <animate attributeName="d"
+        values="M 0 78 Q 150 58 300 78 T 600 78 T 900 78 T 1200 78 V 106 H 0 Z;
+                M 0 74 Q 150 92 300 74 T 600 74 T 900 74 T 1200 74 V 106 H 0 Z;
+                M 0 78 Q 150 58 300 78 T 600 78 T 900 78 T 1200 78 V 106 H 0 Z"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 86 Q 200 68 400 86 T 800 86 T 1200 86 V 106 H 0 Z" fill="url(#ft-wave2)"/>
+    <path d="M 18 2 H 1182 L 1198 18 V 88 L 1182 104 H 18 L 2 88 V 18 Z" fill="none" stroke="#00ff7f" stroke-opacity="0.4" stroke-width="1.4"/>
+    <text x="600" y="35" fill="#f0fdf4" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.8" text-anchor="middle">SUMAANSHCODES  //  BUILT FOR RELIABILITY &amp; SCALE</text>
+    <text x="600" y="55" fill="#86efac" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="1.8" text-anchor="middle">DOOMSDAY EDITION  ·  GLA UNIVERSITY, MATHURA  ·  OPEN TO BACKEND OPPORTUNITIES</text>
+  </g>
+</svg>
