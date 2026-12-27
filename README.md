@@ -123,11 +123,7 @@ I design and build reliable **REST APIs**, structured **relational database sche
 ### Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumaanshcodes/sumaanshcodes/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumaanshcodes/sumaanshcodes/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation for sumaanshcodes" src="https://raw.githubusercontent.com/sumaanshcodes/sumaanshcodes/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <img src="assets/snake-dark.svg" width="100%" alt="GitHub contribution snake animation for sumaanshcodes" />
 </div>
 
 <br />

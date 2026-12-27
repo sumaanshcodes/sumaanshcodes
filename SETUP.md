@@ -22,6 +22,8 @@ sumaanshcodes-profile/
 │   ├── section-stats.svg
 │   ├── section-connect.svg
 │   ├── footer.svg
+│   ├── snake-dark.svg
+│   ├── snake.svg
 │   └── avatar.jpg
 └── .github/
     └── workflows/

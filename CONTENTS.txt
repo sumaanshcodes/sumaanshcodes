@@ -12,6 +12,8 @@ assets/section-projects.svg       Section header — FEATURED MISSIONS (1200x54)
 assets/section-stats.svg          Section header — TELEMETRY & STREAK (1200x54)
 assets/section-connect.svg        Section header — CONNECT & CHANNELS (1200x54)
 assets/footer.svg                 Animated plasma horizon closing footer (1200x106)
+assets/snake-dark.svg             Animated contribution snake (dark theme, auto-updated daily)
+assets/snake.svg                  Animated contribution snake (light theme, auto-updated daily)
 assets/avatar.jpg                 Extracted portrait source embedded in the SVGs
 .github/workflows/snake.yml       Automated daily contribution snake GitHub Action
 
